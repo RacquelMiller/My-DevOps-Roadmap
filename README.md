@@ -6,15 +6,15 @@ I am a Senior Technical Support Associate professional currently supporting ente
 This GitHub is my public accountability journal. Every project, script, and certification milestone will be documented here as I build the skills required to make that transition real.
 
 Where I am right now:
-ServiceNow Certified System Administrator — completed 2025
+ServiceNow Certified System Administrator - completed 2025
 
-CompTIA Network+ — actively studying, target exam May 2025
+CompTIA Network+ - actively studying, target exam May 2025
 
-Linux fundamentals — Week 1, actively working through LabEx DevOps learning path
+Linux fundamentals - Week 1, actively working through LabEx DevOps learning path
 
 What I am building toward:
-Network+ → Linux proficiency → Python scripting → Docker → CI/CD pipelines → AWS Cloud Practitioner → AWS Solutions Architect
+Network+ -> Linux proficiency -> Python scripting -> Docker -> CI/CD pipelines -> AWS Cloud Practitioner -> AWS Solutions Architect
 
 Weekly Progress Log
-Week 1 — March 2026
+Week 1 - March 2026
 Completed Network+ sections 1-3. Started Linux fundamentals on LabEx. Created this repository to document the journey publicly.
