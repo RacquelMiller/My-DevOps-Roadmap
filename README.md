@@ -18,3 +18,9 @@ Network+ -> Linux proficiency -> Python scripting -> Docker -> CI/CD pipelines -
 Weekly Progress Log
 Week 1 - March 2026
 Completed Network+ sections 1-3. Started Linux fundamentals on LabEx. Created this repository to document the journey publicly.
+
+Week 3 Progress Update
+
+Last week I experimented with a passive study method, just watching videos without taking notes to see how well I retained the material. It didn’t work. I ended up rewatching everything and going back to what actually works for me: writing things down.
+
+This week covered Ports & Protocols and Media & Connectors, which also served as reinforcement from last week. Knowing how you learn best is part of the process. Stay in your lane and do what works for you. 
